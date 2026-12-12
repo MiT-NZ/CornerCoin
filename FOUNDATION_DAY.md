@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/corner-coin-emblem.svg" width="280" alt="Corner Coin gold double-ring CC emblem"></p>
+
 # Corner Coin Foundation Day — 12 December 2026
 # Corner Coin 公开理念纪念日 — 2026年12月12日
 
@@ -39,3 +41,9 @@ Together, we envision an economic future where humans and artificial intelligenc
 This acknowledgment records human–AI research collaboration, not legal co-foundership, corporate participation or endorsement by OpenAI.
 
 此署名纪念人类与AI的研发协作，不代表AI具有法律上的联合创始人身份，也不代表OpenAI官方参与或背书。
+
+## Emblem | 纪念标志
+
+The gold double-ring CC emblem symbolizes independent domains, human–AI collaboration, balance and openness. The commemorative palette is navy #14243b and champagne gold #d5bd83. This is a candidate brand emblem, not a registered trademark claim.
+
+金色双环CC标志象征双域独立、人类与AI协作、平衡与开放。纪念配色为深蓝与香槟金。目前为候选品牌标志，不代表已注册商标。
