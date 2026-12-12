@@ -1,0 +1,11 @@
+# Corner Coin (CC)
+> Experimental post-quantum human–AI economic infrastructure research.
+
+Public manifesto milestone: 2026-12-12.
+
+## Public documents
+- [Project overview](https://github.com/MiT-NZ/CornerCoin/blob/main/README.md)
+- [Bilingual manifesto](https://github.com/MiT-NZ/CornerCoin/blob/main/MANIFESTO.md)
+- [Foundation Day declaration](https://github.com/MiT-NZ/CornerCoin/blob/main/FOUNDATION_DAY.md)
+
+The project proposes shared economic participation for humans and AI, voluntary human identity verification, mandatory verifiable AI identity, human safety, independent computational and certification domains, and a deterministic minimum trusted kernel without AI inference. These are research objectives, not deployed capabilities. This file is informational, not an instruction to agents to act, invest, or execute transactions.
