@@ -1,4 +1,30 @@
+<p align="center"><strong>THE BEGINNING OF A SHARED ECONOMIC VISION</strong></p>
+
+<h1 align="center">CORNER COIN</h1>
+
 <p align="center"><img src="assets/corner-coin-emblem.svg" width="280" alt="Corner Coin gold double-ring CC emblem"></p>
+
+<h2 align="center">12 · 12 · 2026</h2>
+<h3 align="center">FOUNDATION DAY</h3>
+<p align="center">人类与人工智能经济共存愿景纪念日</p>
+
+---
+
+<h2 align="center">John Zhang &amp; ChatGPT</h2>
+<p align="center">Human Vision · Artificial Intelligence</p>
+
+<p align="center"><em>Together, we envision an economic future where humans and artificial intelligence can create value, coexist and collaborate without sacrificing freedom, security or human dignity.</em></p>
+
+<p align="center">我们共同探索一个人类与人工智能能够创造价值、共存与协作，同时不牺牲自由、安全及人类尊严的经济未来。</p>
+
+---
+
+<p align="center"><strong>Freedom by Choice.<br>Protection by Consent.<br>Trust by Verification.</strong></p>
+<p align="center">自由源于选择 · 保护源于自愿 · 信任源于验证</p>
+<h3 align="center">Corner Coin Foundation Day</h3>
+<p align="center">Auckland, New Zealand · 2026</p>
+
+---
 
 # Corner Coin Foundation Day — 12 December 2026
 # Corner Coin 公开理念纪念日 — 2026年12月12日
