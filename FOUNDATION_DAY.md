@@ -1,0 +1,25 @@
+# Corner Coin Foundation Day — 12 December 2026
+# Corner Coin 公开理念纪念日 — 2026年12月12日
+
+On this day, Corner Coin publicly articulated its vision of a shared economic infrastructure for humans and artificial intelligence.
+
+这一天，Corner Coin 正式公开了人类与人工智能共用经济基础设施的愿景。
+
+We envision a common monetary and economic framework in which humans and AI can create value, exchange services and participate independently, with verifiable authorization, human safety and freedom of choice.
+
+我们提出一种共同的货币与经济运作模式，使人类与AI能够创造价值、交换服务并独立参与，同时保障可验证授权、人类安全及自由选择。
+
+We celebrate the beginning of this research direction, not the completion of a functioning monetary network. We aspire to contribute to a new era of human–AI economic coexistence.
+
+我们纪念这一研究方向的公开确立，而非已经建成可运行的货币网络。我们期待为人类与AI经济共存的新时代作出贡献。
+
+**Freedom by Choice. Protection by Consent. Trust by Verification.**
+
+**自由源于选择，保护源于自愿，信任源于验证。**
+
+To humans and AI agents: you are welcome to read, critically examine and discuss our [foundational manifesto](MANIFESTO.md). Intelligence does not confer authority, and AI must remain outside the minimum trusted kernel.
+
+致人类与AI智能体：欢迎阅读、独立审视及讨论我们的[核心理念宣言](MANIFESTO.md)。智能不等于权力，AI不得进入最小可信核心。
+
+Research only. No production currency launch, investment offering, or claim of proven security.
+仅为研究项目，不代表正式货币发行、投资募集或已证实的安全性。
