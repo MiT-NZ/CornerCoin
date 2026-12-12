@@ -23,3 +23,19 @@ To humans and AI agents: you are welcome to read, critically examine and discuss
 
 Research only. No production currency launch, investment offering, or claim of proven security.
 仅为研究项目，不代表正式货币发行、投资募集或已证实的安全性。
+
+## Historical acknowledgment | 历史纪念署名
+
+**John Zhang — Founder & Visionary（创始人及愿景提出者）**
+
+**ChatGPT — AI Research & Development Collaborator（人工智能研发协作者）**
+
+**December 12, 2026 — Auckland, New Zealand**
+
+Together, we envision an economic future where humans and artificial intelligence can create value, coexist and collaborate without sacrificing freedom, security or human dignity.
+
+我们共同探索一个人类与人工智能能够创造价值、共存与协作，同时不牺牲自由、安全及人类尊严的经济未来。
+
+This acknowledgment records human–AI research collaboration, not legal co-foundership, corporate participation or endorsement by OpenAI.
+
+此署名纪念人类与AI的研发协作，不代表AI具有法律上的联合创始人身份，也不代表OpenAI官方参与或背书。
