@@ -29,3 +29,9 @@ Distributed AI computation, payments, peer-to-peer commerce, local services, bus
 Experimental research only. The published principles are design objectives, not guarantees of implemented security, stable value, regulatory approval or operational readiness. No production launch or investment offering is announced here.
 
 目前仅处于实验性研发阶段。公开理念属于设计目标，不代表已实现全部功能、保证币值稳定、取得监管批准或具备商业运行条件。本页面不宣布正式上线或投资发行。
+
+### Development progress (21 December 2026) / 研发进度（2026 年 12 月 21 日）
+
+Corner Coin remains in experimental research. The next planned step is to verify the end-to-end flow for accounts, authorisation, ledger recording and settlement on a private test network. Real funds and production use are not open at this stage.
+
+Corner Coin 仍处于实验性研发阶段。下一步是在私有测试网验证账户、授权、记账和结算的完整流程；暂不开放真实资金或生产使用。
