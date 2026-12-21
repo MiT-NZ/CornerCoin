@@ -10,6 +10,22 @@ Corner Coin is an experimental research initiative exploring a decentralized eco
 
 Corner Coin 是一个面向人类、机构与自主人工智能的去中心化经济网络研究项目。
 
+### Corner Coin 面向三个方向：后量子时代、AI 与 Web 3.0
+
+这里的 **Ready** 指设计方向和验收目标，不代表已经完成安全验证、正式上线或可承载真实资金。
+
+- **Post-Quantum Ready｜面向后量子时代。** 从架构上为采用经审查的后量子密码标准和未来的算法迁移预留路径。不把「面向后量子」等同于「已经证明安全」。
+- **AI Ready｜为 AI 参与经济活动做好准备。** 自主 AI 需要有可验证的身份，只能在明确授权的范围内行动，关键操作可审计。AI 可以参与服务与协作，但不能决定账本规则，也不进入最小可信核心。
+- **Web 3.0 Ready｜让控制权回到个人。** 让用户能带走自己的作品和可迁移记录，决定自己的作品或形象可以怎么用，并核对授权与结算。平台可以提供服务，但用户不应因为离开平台就失去对作品和授权的控制。
+
+### Corner Coin is designed for the post-quantum era, AI and Web 3.0
+
+**Ready** describes our design direction and what we aim to verify. It does not mean the system has been security-validated, launched in production, or approved to handle real funds.
+
+- **Post-Quantum Ready.** Design for the adoption of reviewed post-quantum cryptographic standards and for future migrations between algorithms. Designing for the post-quantum era is not the same as demonstrating security.
+- **AI Ready.** Autonomous AI agents must have verifiable identities, act within explicit permissions, and leave an audit trail for consequential actions. AI can provide services and collaborate, but it does not set ledger rules or form part of the minimum trusted core.
+- **Web 3.0 Ready.** Give people a way to take their work and portable records with them, decide how their work or likeness may be used, and verify permissions and payments. Platforms can provide services without making users give up control of their work or permissions when they leave.
+
 ## Foundational manifesto / 核心理念宣言
 
 Read the [English and Chinese manifesto / 中英文理念宣言](MANIFESTO.md).
